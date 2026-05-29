@@ -4,4 +4,4 @@
 
 Показывает работу приложения с точки зрения клиента
 ***
-<img width="1280" height="1171" alt="usecise" src="https://github.com/user-attachments/assets/4d71185f-87aa-424a-90d6-cc31fd8aecce" />
+<img width="1280" height="684" alt="usecice" src="https://github.com/user-attachments/assets/d706c8df-c31f-475d-b456-04b8ef18db97" />
